@@ -1,0 +1,70 @@
+{
+    "beamforming_type": "mrt",
+    "evaluation_seed": 716,
+    "episode_steps": 250,
+    "episode_length_configured": 250,
+    "initial_position_m": [
+        0.0,
+        0.0,
+        50.0
+    ],
+    "final_position_m": [
+        80.0,
+        80.0,
+        50.0
+    ],
+    "target_position_m": [
+        80.0,
+        80.0,
+        50.0
+    ],
+    "final_position_error_m": 0.0,
+    "total_episode_reward": 6686.679580450058,
+    "average_reward_per_step": 26.74671832180023,
+    "total_episode_sum_throughput_bit_per_s_per_hz": 6686.679682311812,
+    "average_sum_rate_bit_per_s_per_hz": 26.74671872924725,
+    "user_episode_throughputs_bit_per_s_per_hz": [
+        3287.775567444737,
+        3398.9041148670935
+    ],
+    "user_average_rates_bit_per_s_per_hz": [
+        13.15110226977895,
+        13.595616459468374
+    ],
+    "user_average_sinr_linear": [
+        13444.657170422195,
+        19149.921417464888
+    ],
+    "user_average_sinr_db": [
+        41.28549732487759,
+        42.8216699616201
+    ],
+    "requested_action_counts": {
+        "Hover": 177,
+        "Right": 30,
+        "Left": 38,
+        "Forward": 5,
+        "Backward": 0
+    },
+    "executed_action_counts": {
+        "Hover": 176,
+        "Right": 37,
+        "Left": 29,
+        "Forward": 8,
+        "Backward": 0
+    },
+    "overridden_action_count": 10,
+    "action_override_percentage": 4.0,
+    "user_positions_m": [
+        [
+            76.70929947646084,
+            70.75095522106328,
+            0.0
+        ],
+        [
+            29.672698836305976,
+            79.76470123200137,
+            0.0
+        ]
+    ]
+}
